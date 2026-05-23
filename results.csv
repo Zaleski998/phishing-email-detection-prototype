@@ -1,0 +1,51 @@
+id,subject,sender,matched_keywords,sender_flags,content_score,sender_score,risk_score,prediction,actual,status
+1,RE: Trial IRC Certificate Application,Racing <uqyrmo@sailing.ie>,,,0,0,0,legitimate,legitimate,Correct
+2,[spambayes-dev] WG: false positive,Wilhelm Klenner <pr@klenner.at>,attached,,1,0,1,legitimate,legitimate,Correct
+3,Supervisors PhD students: 6-monthly reports...,"""Mickisch, Freda"" <e.bsnrgtrf@massey.ac.nz>",,,0,0,0,legitimate,legitimate,Correct
+4,[SM-USERS] SM 1.4.13 Configuration Question: Mail Domain Parameter,Nancy Graziano <qgzon.djsmosok@gmail.com>,"login, password",,4,0,4,phishing,legitimate,Wrong
+5,sa-learn --ham ground rules,Gene Heskett <vvqn.qwwsabl@verizon.net>,,,0,0,0,legitimate,legitimate,Correct
+6,Re: permission denied while using pipe in master.cf,Jordi Moles <bfjbt@cdmon.com>,confirm,,2,0,2,legitimate,legitimate,Correct
+7,postfix + dkim-filter + email lists - milter troubles (can't read SMFIC_HEADER,Daniel Black <vsfqdv.gwbd@internode.on.net>,,,0,0,0,legitimate,legitimate,Correct
+8,Mail Sending problem,Goutam Baul <uelsuu.cjgy@cesc.co.in>,"account, security, limited",,4,0,4,phishing,legitimate,Wrong
+9,SASL questions,AlxFrag <tizablg@gmail.com>,"verify, login",,4,0,4,phishing,legitimate,Wrong
+10,[SM-USERS] errors,Helmut Hullen <artmmo@t-online.de>,,,0,0,0,legitimate,legitimate,Correct
+11,PhD 6-monthly reports...,"""Mickisch, Freda"" <e.bsnrgtrf@massey.ac.nz>",,,0,0,0,legitimate,legitimate,Correct
+12,Re: Virtual Config Dir Problem,Uprising <eufwnkrm@cli.di.unipi.it>,account,,1,0,1,legitimate,legitimate,Correct
+13,Re: Mail Sending problem,Charles Marcus <qqugswo@Media-Brokers.com>,,,0,0,0,legitimate,legitimate,Correct
+14,BCC mail 'storms',Thomas Ledbetter <htjdyuac@revelstone.net>,,,0,0,0,legitimate,legitimate,Correct
+15,Re: sa-learn weirdness...,John Hardin <ewhxebq@impsec.org>,security,,1,0,1,legitimate,legitimate,Correct
+16,[spambayes-dev] Vista compatibilty,Marko von Oppen <milbo@von-oppen.com>,,,0,0,0,legitimate,legitimate,Correct
+17,Mail attachements truncated,Jakub Nadolny <enepi.vylgnov@carrywater.pl>,alert,,1,0,1,legitimate,legitimate,Correct
+18,[SM-DEVEL] SubFolders untranslated,Helen Ayele <hesoqq79@gmail.com>,,,0,0,0,legitimate,legitimate,Correct
+19,Forwarding all localmail,Randy Ramsdell <bauwbxzae@livedatagroup.com>,,,0,0,0,legitimate,legitimate,Correct
+20,Re: Forwarding all localmail,Tolga <jahdh@ozses.net>,,,0,0,0,legitimate,legitimate,Correct
+21,server is rejecting mail from single domain,"""James D. Parra"" <juhssv@MusicReports.com>",,,0,0,0,legitimate,legitimate,Correct
+22,Re: SASL questions,mouss <qpeqr@netoyen.net>,"verify, login",,4,0,4,phishing,legitimate,Wrong
+23,Re: sa-learn weirdness...,Arthur Dent <bo.xcdj@troodos.demon.co.uk>,update,,1,0,1,legitimate,legitimate,Correct
+24,Re: [SM-USERS] Autorespond plugin,Paul Lesniewski <evhq@squirrelmail.org>,,,0,0,0,legitimate,legitimate,Correct
+25,Re: [SM-USERS] SM 1.4.13 Configuration Question: Mail Domain Parameter,Paul Lesniewski <evhq@squirrelmail.org>,"login, password",,4,0,4,phishing,legitimate,Wrong
+26,Re: [SM-USERS] errors,Paul Lesniewski <evhq@squirrelmail.org>,,,0,0,0,legitimate,legitimate,Correct
+27,Re: [SM-USERS] errors,Helmut Hullen <artmmo@t-online.de>,,,0,0,0,legitimate,legitimate,Correct
+28,Re: sa-learn --ham ground rules,Gene Heskett <vvqn.qwwsabl@verizon.net>,account,,1,0,1,legitimate,legitimate,Correct
+29,Re: [opensuse] Intel 3945 Wireless Problem opensuse 10.3,Chuck Stuettgen <xprurljifw@gmail.com>,password,,2,0,2,legitimate,legitimate,Correct
+30,RE: NorthTec Account/Password,Kevin Jacobson <wffjeanja@northtec.ac.nz>,"login, password, account, security",,6,0,6,phishing,legitimate,Wrong
+31,Payment confirmation #1047993667197627481,Glenn Mckay <evbwt@booksandoldlace.com>,"confirm, password, account, payment, attached, invoice, unauthorized, immediately",,12,0,12,phishing,phishing,Correct
+32,Payment confirmation #2711018404799517757,Mortgage Services LLC <cnt@boeckmann.com>,"confirm, account, payment, attached, invoice, unauthorized, immediately",,10,0,10,phishing,phishing,Correct
+33,Payment confirmation #8856279318964985918,Monroe Nelson <tefarooq@enia.com>,"confirm, password, account, payment, attached, invoice, unauthorized, immediately",,12,0,12,phishing,phishing,Correct
+34,Payment confirmation #6463227761195308717,Mortgage Services LLC <otrvv@boys-intiem.com>,"confirm, account, payment, attached, invoice, unauthorized, immediately",,10,0,10,phishing,phishing,Correct
+35,Payment confirmation #1407782780971424125,Mortgage Services LLC <tenndaymond5@icqmail.com>,"confirm, account, payment, attached, invoice, unauthorized, immediately",,10,0,10,phishing,phishing,Correct
+36,Update your payment information.,AdWords-NoReplay <adwords-noreply@google.com>,"account, update, payment, suspended",,5,0,5,phishing,phishing,Correct
+37,You have one or more alerts.,Google AdWords-noreply <adwords-noreply@google.com>,"account, alert, update, payment, suspended",,6,0,6,phishing,phishing,Correct
+38,Reactivate Your AdWords Google Account.,Google AdWords <reactivation@google.com>,"account, update, payment, suspended",,5,0,5,phishing,phishing,Correct
+39,Submit your payment information.,Google-AdWords <adwords-noreply@google.com>,"account, update, payment, suspended",,5,0,5,phishing,phishing,Correct
+40,Update Your Billing Information.,Google-AdWords-Noreply <support@google.com>,"account, update, billing, payment, suspended",suspicious sender word: support,6,1,7,phishing,phishing,Correct
+41,Please submit your payment information.,Google-AdWords-Noreply <support@google.com>,"account, update, payment, suspended",suspicious sender word: support,5,1,6,phishing,phishing,Correct
+42,Please re-submit your payment information.,Google-AdWords-Noreply <support@google.com>,"account, update, payment, suspended",suspicious sender word: support,5,1,6,phishing,phishing,Correct
+43,Update Your Billing Information.,Google-AdWords <support-adwords@google.com>,"account, update, billing, payment, suspended",suspicious sender word: support,6,1,7,phishing,phishing,Correct
+44,Your ads are not running.,AdWords-NoReplay <adwords-noreply@google.com>,"account, update, payment, suspended",,5,0,5,phishing,phishing,Correct
+45,Your AdWords Google Account is stoped.,Google-AdWords <reactivation@google.com>,"account, update, payment, suspended",,5,0,5,phishing,phishing,Correct
+46,Please Update Your Billing Information.,Google AdWords-noreply <adwords-noreply@google.com>,"account, update, billing, payment, suspended",,6,0,6,phishing,phishing,Correct
+47,Lloyds TSB Bank - Online Security Measures,Lloyds TSB Bank plc <service@lloydstsb.com>,"verify, account, security, update, click, link, bank",,9,0,9,phishing,phishing,Correct
+48,You have one or more alerts.,Google AdWords <reactivation@google.com>,"account, alert, update, payment, suspended",,6,0,6,phishing,phishing,Correct
+49,Important Online Service Notification From LloydsTSB Bank Electronic Banking,Lloyds TSB Bank Internet Banking <technical_support_ref_27mp@lloydstsb.co.uk>,"confirm, security, update, link, bank",suspicious sender word: support,7,1,8,phishing,phishing,Correct
+50,Update Your Billing Information.,Google AdWords <reactivation@google.com>,"account, update, billing, payment, suspended",,6,0,6,phishing,phishing,Correct
